@@ -1,0 +1,6 @@
+{
+  "name": "Akhanei.Com - Multivendor E-Commerce, Reseller & POS Platform",
+  "description": "Akhanei.Com — Bangladesh's bilingual everyday digital portal: free smart tools, calculators, verified deals, AI directory, BD citizen guides, TutorConnect, weekly education & jobs, 64-district classifieds, rentals, lost & found, blood donors, and multi-vendor marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

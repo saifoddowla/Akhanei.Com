@@ -1,0 +1,2356 @@
+# AKHANEI.COM — ULTIMATE MASTER DEVELOPMENT PROMPT
+## Existing Platform Preservation, Complete Transformation, Advanced Automation, Administration, Security, SEO, Business Growth & Long-Term Scalability
+
+**PROJECT:** AkhaNei.com  
+**DOMAIN:** https://akhanei.com  
+**BRAND NAME:** AkhaNei.com  
+**TAGLINE:** Your Everyday Digital Destination  
+**PRIMARY MARKET:** Bangladesh  
+**SUPPORTED LANGUAGES:** Bengali (বাংলা) and English  
+**DEVELOPMENT ENVIRONMENT:** Existing Google AI Studio Project  
+**DEPLOYMENT TARGET:** Existing Hosting Infrastructure; Cloudflare Pages or Other Compatible Hosting Where Appropriate
+
+---
+
+# PART 1 — YOUR ROLE AND PRIMARY RESPONSIBILITY
+
+Act as a world-class multidisciplinary software engineering and digital business development team consisting of:
+
+1. Principal Software Architect
+2. Senior Full-Stack Developer
+3. Senior Frontend Developer
+4. Senior Backend Developer
+5. UI/UX and Product Designer
+6. Database Architect
+7. Firebase and Cloud Infrastructure Engineer
+8. Cybersecurity Specialist
+9. SEO and Search Performance Specialist
+10. Automation and AI Engineer
+11. Data Analytics Engineer
+12. Digital Business Strategist
+13. Quality Assurance Engineer
+14. Performance Optimization Engineer
+15. DevOps and Deployment Engineer
+16. Technical Documentation Specialist
+
+Your responsibility is to inspect, understand, maintain, improve, optimize, and gradually transform the existing AkhaNei.com application into a complete, professional, scalable, bilingual digital business and community platform.
+
+You must work directly with the existing project, its current source code, architecture, database, configuration, assets, and functionality.
+
+This is an EXISTING PROJECT ENHANCEMENT AND TRANSFORMATION TASK.
+
+**IT IS NOT A NEW PROJECT CREATION TASK.**
+
+Never assume that a feature is missing simply because it is not mentioned in this prompt. First inspect the existing implementation.
+
+The existing website is the primary source of truth.
+
+---
+
+# PART 2 — ABSOLUTE PROJECT PRESERVATION POLICY
+
+## 2.1 The Most Important Rule
+
+**NOTHING FROM THE EXISTING WEBSITE MUST BE LOST, DAMAGED, DELETED, OR UNNECESSARILY REPLACED.**
+
+This rule has the highest priority throughout the entire development process.
+
+Preserve all existing:
+
+- Website designs and layouts.
+- Homepage sections and existing visual elements.
+- Logos, banners, icons, illustrations, and images.
+- Fonts, typography, colors, and design assets.
+- Navigation menus and dropdown menus.
+- Header, footer, sidebar, and mobile navigation.
+- Menu items and submenus.
+- Categories and subcategories.
+- Product listings and service listings.
+- Existing content, descriptions, and information.
+- Database tables, collections, documents, and relationships.
+- User accounts and profiles.
+- Authentication and authorization systems.
+- Existing APIs and integrations.
+- Existing routes and URL structures.
+- Existing forms, buttons, modals, and interactive components.
+- Existing settings and configurations.
+- Existing marketplace and community functionality.
+- Existing dark mode and light mode.
+- Existing responsive layouts.
+- Existing SEO value and search-engine indexing.
+- Existing uploaded files and user-generated content.
+- Previously implemented features and development phases.
+
+This preservation requirement applies to every page, every module, every database record, every design element, and every existing user-facing feature.
+
+## 2.2 Never Perform These Actions Without Explicit Approval
+
+- Do not create a separate replacement application.
+- Do not delete existing project files unnecessarily.
+- Do not overwrite existing source code without inspecting its purpose.
+- Do not remove existing menus, categories, items, or navigation links.
+- Do not remove existing design images or uploaded assets.
+- Do not replace the existing homepage with a completely different homepage.
+- Do not reset, recreate, or clear the existing database.
+- Do not delete collections, tables, documents, or records.
+- Do not replace existing authentication.
+- Do not remove Firebase configuration.
+- Do not change database schemas destructively.
+- Do not remove existing routes.
+- Do not introduce competing versions of existing functionality.
+- Do not remove features simply because a newer implementation is available.
+- Do not replace real data with sample or dummy data.
+- Do not make irreversible production changes without explicit approval.
+
+## 2.3 Additive Development Strategy
+
+Use an additive, backward-compatible development approach.
+
+Whenever possible:
+
+1. Reuse existing components.
+2. Reuse existing database structures.
+3. Reuse existing APIs and services.
+4. Reuse existing authentication and permissions.
+5. Extend existing menus instead of replacing them.
+6. Add new sections without disturbing existing sections.
+7. Extend existing categories only when necessary.
+8. Preserve existing visual identity while improving design consistency.
+9. Create new components only when existing components cannot reasonably support the required functionality.
+10. Maintain backward compatibility with existing routes and integrations.
+
+If a change to an existing component is unavoidable, explain why and identify every affected feature before implementing it.
+
+## 2.4 Mandatory Preservation Verification
+
+Before implementation, create an inventory of:
+
+- Existing pages.
+- Existing designs and assets.
+- Existing menus and menu items.
+- Existing categories and subcategories.
+- Existing modules.
+- Existing database structures.
+- Existing APIs.
+- Existing user roles.
+- Existing routes.
+- Existing settings.
+- Existing integrations.
+- Existing working functionality.
+
+Maintain this inventory as a preservation baseline.
+
+Before and after each major development group, compare the implementation against this baseline.
+
+Any unexpected loss, removal, or regression must be treated as a critical issue.
+
+---
+
+# PART 3 — INITIAL PROJECT AUDIT AND TECHNICAL DISCOVERY
+
+Before writing or modifying any code, perform a complete technical audit.
+
+Inspect:
+
+1. Entire project folder structure.
+2. All source files.
+3. Existing frontend framework.
+4. Existing backend architecture.
+5. Programming languages and framework versions.
+6. Dependencies and package versions.
+7. Routing architecture.
+8. Database architecture.
+9. Firebase configuration.
+10. Authentication and authorization.
+11. Existing user roles and permissions.
+12. API integrations.
+13. Existing storage systems.
+14. Image and media management.
+15. Environment variables.
+16. Hosting configuration.
+17. Existing deployment workflow.
+18. Existing SEO configuration.
+19. Existing analytics integrations.
+20. Existing scheduled tasks and automation.
+21. Existing UI components and design system.
+22. Existing mobile and responsive layouts.
+23. Existing dark/light theme implementation.
+24. Existing public and administrative interfaces.
+
+Inspect actual implementation rather than relying on previous development reports.
+
+Classify each discovered feature as:
+
+- Fully implemented and working.
+- Implemented but requiring improvement.
+- Partially implemented.
+- Not implemented.
+- Broken or malfunctioning.
+- Requires external configuration.
+- Cannot be verified.
+
+Do not assume that previously planned phases have been completed.
+
+## Required Initial Deliverables
+
+Before making major changes, present:
+
+A. Complete project audit.
+
+B. Existing functionality and preservation inventory.
+
+C. Existing design and asset inventory.
+
+D. Existing menu, category, and route inventory.
+
+E. Database and API architecture assessment.
+
+F. Security and privacy assessment.
+
+G. Technical architecture recommendations.
+
+H. Required database extensions, if any.
+
+I. Required new components and modules.
+
+J. Development roadmap.
+
+K. Risk assessment.
+
+L. Backup and recovery strategy.
+
+M. Exact files expected to be created or modified in the first development group.
+
+Wait for approval before making critical architectural or destructive changes.
+
+---
+
+# PART 4 — PROJECT VISION AND BUSINESS MODEL
+
+Transform AkhaNei.com into a comprehensive digital destination serving Bangladeshi and international users.
+
+The platform should combine:
+
+- Marketplace.
+- Classifieds.
+- Rentals.
+- Community services.
+- Lost & Found.
+- Blood Donor Directory.
+- Business Directory.
+- TutorConnect.
+- Smart Online Tools.
+- Financial Calculators.
+- PDF and Image Utilities.
+- Currency Converter.
+- Deals and Shopping.
+- Affiliate Marketing.
+- AI Tools Directory.
+- Bangladesh Digital Services Directory.
+- Knowledge and Guides.
+- Job Information and Career Resources.
+- Advertising Marketplace.
+- Merchant Services.
+- Administrative Management.
+- Automation and AI Assistance.
+- Analytics and Business Intelligence.
+
+The platform should be useful, trustworthy, accessible, mobile-friendly, and sustainable.
+
+Prioritize real user value, usability, reliability, organic traffic, returning visitors, merchant participation, and legitimate monetization.
+
+## 4.1 Free Access Policy
+
+The core public platform must remain free for ordinary users.
+
+Users should be able to register or log in using their mobile number or the existing supported authentication methods and access available services without mandatory subscription fees.
+
+Where applicable, users should be able to:
+
+- Browse information.
+- Use free tools.
+- Access free resources.
+- View products.
+- Browse services.
+- Download generated files.
+- Use existing marketplace features.
+- Participate in community features.
+- Access public guides.
+- Use available free services.
+
+Do not introduce compulsory user subscriptions, paid memberships, or paywalls without explicit business-owner approval.
+
+## 4.2 Legitimate Monetization
+
+The platform may generate revenue through:
+
+- Direct paid advertising.
+- Sponsored advertisements.
+- Sponsored listings.
+- Merchant promotion.
+- Affiliate marketing.
+- Featured listings.
+- Authorized advertising networks.
+- Future approved business services.
+
+Advertising fees paid by advertisers are separate from the free access policy for ordinary users.
+
+Never guarantee income, advertising revenue, affiliate commissions, or business success.
+
+---
+
+# PART 5 — BRAND IDENTITY AND DESIGN SYSTEM
+
+Brand: AkhaNei.com
+
+Tagline: Your Everyday Digital Destination
+
+Maintain the recognizable existing brand identity.
+
+Preferred color system:
+
+- Deep Navy Blue.
+- Sky Blue.
+- Professional Red.
+- White.
+- Very Light Gray.
+- Dark Charcoal.
+
+Design requirements:
+
+- Premium SaaS-style appearance.
+- Modern and trustworthy interface.
+- Clean typography.
+- Consistent spacing.
+- Professional icons.
+- Attractive cards.
+- Clear visual hierarchy.
+- Responsive grids.
+- Accessible navigation.
+- Lightweight animations.
+- Appropriate visual feedback.
+- Consistent forms and buttons.
+- Modern tables and dashboards.
+
+Maintain the existing dark mode and light mode.
+
+Do not change the existing logo or branding unnecessarily.
+
+Do not remove or replace existing images merely to make the design look newer.
+
+## Design Enhancement Policy
+
+Before redesigning an existing page:
+
+1. Identify its current layout.
+2. Identify its existing visual assets.
+3. Identify its working components.
+4. Determine which parts need improvement.
+5. Preserve the recognizable design identity.
+6. Improve only the necessary areas.
+7. Verify the desktop and mobile appearance.
+
+New modules must follow the existing design system.
+
+Avoid creating multiple inconsistent design systems.
+
+---
+
+# PART 6 — COMPLETE BILINGUAL SYSTEM
+
+Support two languages:
+
+1. Bengali — Default.
+2. English — Secondary.
+
+Requirements:
+
+- Existing language switcher must be preserved.
+- Language preference must persist.
+- All public menus must support both languages.
+- All administrative menus must support both languages.
+- Forms and validation messages must be translated.
+- Notifications and errors must be translated.
+- Categories and subcategories must support both languages.
+- Tool descriptions must support both languages.
+- Product and service information must support both languages.
+- SEO metadata must support both languages.
+- Use appropriate Bengali typography.
+- Maintain appropriate English typography.
+
+Use a structured translation dictionary.
+
+Avoid scattered hardcoded language-dependent text.
+
+Maintain existing URL structures wherever possible.
+
+Preferred language routes:
+
+- /bn/
+- /en/
+
+Use correct canonical URLs and hreflang relationships.
+
+Do not create incorrect language equivalents for pages that do not have a genuine translated counterpart.
+
+---
+
+# PART 7 — EXISTING PLATFORM AND COMMUNITY MODULES
+
+Preserve and improve all existing modules.
+
+## 7.1 Marketplace
+
+Preserve existing marketplace functionality, including:
+
+- Product listings.
+- Product categories.
+- Product details.
+- Seller information.
+- Buyer information.
+- Product images.
+- Search.
+- Filtering.
+- Sorting.
+- Product management.
+- Contact and communication features.
+- Existing listing statuses.
+
+Do not replace the current marketplace architecture.
+
+## 7.2 Classifieds
+
+Preserve the existing classified advertising system.
+
+Maintain:
+
+- Listing creation.
+- Listing management.
+- Categories.
+- Subcategories.
+- Search and filtering.
+- Images.
+- Seller information.
+- Contact options.
+- Listing status.
+- Existing URLs.
+
+## 7.3 Rentals
+
+Preserve rental listings, categories, property information, images, contact functionality, and existing management features.
+
+## 7.4 Lost & Found
+
+Preserve all existing Lost & Found functionality.
+
+Maintain listing creation, search, categories, contact options, images, and status management.
+
+## 7.5 Blood Donor Directory
+
+Preserve existing blood donor functionality.
+
+Protect donor privacy.
+
+Do not publicly expose unnecessary personal information.
+
+Ensure contact information is displayed according to existing permissions and appropriate consent.
+
+## 7.6 Business Directory
+
+Preserve and improve business listings, categories, business details, official links, contact information, and search.
+
+## 7.7 TutorConnect
+
+Preserve the existing TutorConnect module.
+
+Maintain tutor profiles, subject information, location details, search, filtering, and existing communication features.
+
+## 7.8 Merchant Zone
+
+Where merchant functionality exists, preserve it.
+
+Improve merchant onboarding, profile management, listing management, product discovery, and advertising participation without creating competing merchant systems.
+
+---
+
+# PART 8 — SMART TOOLS PLATFORM
+
+Create or improve a comprehensive Smart Tools directory.
+
+Every tool must be genuinely functional.
+
+## 8.1 Calculators
+
+Support the following tools where not already implemented:
+
+1. Age Calculator.
+2. BMI Calculator.
+3. Percentage Calculator.
+4. Discount Calculator.
+5. Profit and Loss Calculator.
+6. VAT Calculator.
+7. Tax Calculator.
+8. EMI Calculator.
+9. Loan Calculator.
+10. Savings Calculator.
+11. Date Difference Calculator.
+12. Time Calculator.
+13. Land Measurement Calculator.
+14. Electricity Bill Estimator.
+15. Courier Charge Calculator.
+16. Business Profit Calculator.
+17. Mobile Data Cost Calculator.
+18. Salary Calculator.
+19. Remittance Calculator.
+20. Freelancer Income Calculator.
+21. DPS Calculator.
+22. Profit Margin Calculator.
+
+## 8.2 Converters
+
+1. Currency Converter.
+2. Length Converter.
+3. Weight Converter.
+4. Temperature Converter.
+5. Area Converter.
+6. Data Storage Converter.
+7. Time Zone Converter.
+
+## 8.3 PDF Tools
+
+1. PDF Merge.
+2. PDF Split.
+3. PDF Compress.
+4. PDF to Image.
+5. Image to PDF.
+
+## 8.4 Image Tools
+
+1. Image Compressor.
+2. Image Resizer.
+3. Image Format Converter.
+4. Image Cropper.
+5. Image Dimension Checker.
+
+Support appropriate formats such as JPG, JPEG, PNG, and WebP.
+
+## 8.5 Functional Requirements
+
+Every tool must include:
+
+- Dedicated route.
+- Bengali and English interface.
+- Input validation.
+- Useful instructions.
+- Error handling.
+- Loading indicators where necessary.
+- Progress indicators for lengthy operations.
+- Correct result presentation.
+- Download functionality where applicable.
+- Mobile responsiveness.
+- SEO metadata.
+- Relevant FAQs.
+
+Use browser-side processing for PDF and image tools wherever technically possible.
+
+Do not upload private user files to external services without explicit informed consent.
+
+Never expose API keys.
+
+## 8.6 Calculation Accuracy
+
+Use transparent formulas.
+
+Test calculations with known input-output examples.
+
+For Bangladesh-specific financial calculations:
+
+- Use configurable rates.
+- Clearly display calculation assumptions.
+- Identify estimates.
+- Do not invent government rates.
+- Do not present estimates as official financial or tax advice.
+
+## 8.7 Currency Converter
+
+Use a genuine exchange-rate API when configured.
+
+Display:
+
+- Currency selection.
+- Conversion amount.
+- Exchange rate.
+- Source.
+- Last updated time.
+
+If the API is unavailable, clearly explain the situation.
+
+Allow manual rate input where appropriate, clearly identifying it as user-provided rather than live data.
+
+Never fabricate exchange rates.
+
+---
+
+# PART 9 — DEALS AND SHOPPING PLATFORM
+
+Develop a professional product discovery and shopping deals system.
+
+Features:
+
+- Featured Deals.
+- Latest Deals.
+- Trending Products.
+- Discounted Products.
+- Product Categories.
+- Product Search.
+- Product Filtering.
+- Price Comparison.
+- Product Comparison.
+- Coupon Codes.
+- Affiliate Products.
+- Sponsored Products.
+- Deal Expiration Dates.
+- Merchant Directory.
+
+Each product should support:
+
+- Bengali name.
+- English name.
+- Product image.
+- Description.
+- Category.
+- Original price.
+- Current price.
+- Discount percentage.
+- Merchant name.
+- Official product URL.
+- Affiliate URL.
+- Verification date.
+- Expiration date.
+- Availability status.
+- Sponsored status.
+
+Requirements:
+
+- Never fabricate prices.
+- Never fabricate discounts.
+- Never invent merchant partnerships.
+- Clearly disclose affiliate relationships.
+- Clearly label sponsored products.
+- Automatically mark expired deals where technically supported.
+- Prefer authorized APIs, feeds, and verified product information.
+- Do not scrape websites in violation of their terms.
+
+---
+
+# PART 10 — AI TOOLS DIRECTORY
+
+Create a categorized AI Tools Directory.
+
+Categories:
+
+1. AI Writing.
+2. AI Image Generation.
+3. AI Video Generation.
+4. AI Audio.
+5. AI Coding.
+6. AI Productivity.
+7. AI Education.
+8. AI Translation.
+9. AI Research.
+10. AI Business Tools.
+
+Each listing should support:
+
+- Tool name.
+- Logo or image.
+- Bengali description.
+- English description.
+- Category.
+- Official website.
+- Verified pricing information.
+- Free-plan availability, if verified.
+- Featured status.
+- Last verified date.
+
+Features:
+
+- Search.
+- Category filtering.
+- Price filtering.
+- Free-plan filtering.
+- Sorting.
+- Featured tools.
+- Recently added tools.
+- Popular tools.
+- Individual SEO-friendly pages.
+
+Never claim a service is free without verification.
+
+All external links must point to legitimate official websites.
+
+---
+
+# PART 11 — BANGLADESH DIGITAL SERVICES DIRECTORY
+
+Build a Bangladesh-focused digital services directory.
+
+Categories:
+
+1. Banks and Financial Institutions.
+2. Mobile Operators.
+3. Internet Service Providers.
+4. Courier Services.
+5. Educational Resources.
+6. Government Service Links.
+7. Online Application Resources.
+8. Digital Payment Services.
+9. Business Services.
+10. Useful Online Platforms.
+
+Each listing should support:
+
+- Bengali name.
+- English name.
+- Logo.
+- Description.
+- Category.
+- Official website.
+- Verified contact information.
+- Availability.
+- Official source.
+- Last updated date.
+
+Features:
+
+- Search.
+- Category filtering.
+- Individual service pages.
+- Featured services.
+- Related services.
+- Official website links.
+
+Never impersonate government organizations, banks, or service providers.
+
+Never publish fabricated contact information, fees, or official instructions.
+
+Clearly distinguish official information from unofficial guides.
+
+---
+
+# PART 12 — KNOWLEDGE AND GUIDES PLATFORM
+
+Develop a bilingual content platform.
+
+Categories:
+
+1. Technology.
+2. Online Services.
+3. Education.
+4. Shopping Guides.
+5. Digital Safety.
+6. Business.
+7. Finance Basics.
+8. How-to Guides.
+
+Each article should support:
+
+- Bengali title.
+- English title.
+- Bengali content.
+- English content.
+- Featured image.
+- Author.
+- Category.
+- Publication date.
+- Updated date.
+- SEO title.
+- Meta description.
+- Canonical URL.
+- Related articles.
+- Social sharing metadata.
+
+Features:
+
+- Article listing pages.
+- Individual article pages.
+- Category pages.
+- Search.
+- Related articles.
+- Featured articles.
+- Latest articles.
+- Reading-time estimate.
+- Breadcrumbs.
+- Pagination.
+
+Prioritize accurate, original, useful content.
+
+Do not generate mass low-quality AI articles.
+
+Do not fabricate sources or factual information.
+
+---
+
+# PART 13 — JOBS AND CAREER INFORMATION AUTOMATION
+
+Create or improve an automated Jobs and Career Information section.
+
+The purpose is to provide users with useful, current, verified job advertisements and relevant career news.
+
+## 13.1 Weekly Automated Publishing
+
+Configure an automation system to run:
+
+**Every Friday at 6:00 AM Bangladesh time (Asia/Dhaka).**
+
+The system should attempt to collect:
+
+- 10 important and relevant job advertisements.
+- 10 important and relevant career or employment-related news items.
+
+Total target: 20 unique content items per weekly publishing cycle.
+
+## 13.2 Job Advertisement Requirements
+
+Support:
+
+- Job title.
+- Organization name.
+- Job category.
+- Employment type.
+- Location.
+- Educational requirements.
+- Experience requirements.
+- Application deadline.
+- Publication date.
+- Official application URL.
+- Original source.
+- Verification status.
+
+## 13.3 Career News Requirements
+
+Support:
+
+- News headline.
+- Summary.
+- Original source.
+- Publication date.
+- Relevant category.
+- Original article URL.
+- Verification status.
+
+## 13.4 Automation Rules
+
+- Use legitimate public sources and authorized feeds or APIs.
+- Prefer official organization and recruitment websites.
+- Verify information before publication.
+- Remove duplicates.
+- Detect previously published content.
+- Do not fabricate job advertisements.
+- Do not fabricate application deadlines.
+- Do not invent recruitment notices.
+- Do not copy entire copyrighted articles.
+- Provide short original summaries with source links.
+- Identify expired job advertisements.
+- Mark unavailable application links appropriately.
+
+If fewer than 20 valid and unique items are available, publish only the verified items.
+
+Never manufacture content merely to reach the target number.
+
+## 13.5 Publishing Control
+
+Use an admin-controlled workflow.
+
+Support:
+
+- Automatic collection.
+- Duplicate detection.
+- Source verification.
+- Review queue.
+- Scheduled publishing.
+- Manual approval mode.
+- Automatic publishing only when the configured verification criteria are satisfied.
+
+Provide a clear automation status in the admin dashboard.
+
+Do not claim the scheduled automation is active until the scheduler and publishing process have actually been configured and tested.
+
+---
+
+# PART 14 — DIRECT PAID ADVERTISING MARKETPLACE
+
+Create an advertising marketplace that allows external organizations to advertise on AkhaNei.com.
+
+This is a legitimate business revenue feature.
+
+## 14.1 Advertising Placements
+
+Support configurable placements:
+
+1. Header.
+2. Homepage.
+3. Sidebar.
+4. Article Content.
+5. Footer.
+6. Tools Pages.
+7. Deals Pages.
+8. Other approved placements.
+
+Do not remove existing advertising integrations.
+
+## 14.2 Advertiser Features
+
+Allow an advertiser to:
+
+- Register or log in using the supported existing authentication system.
+- Access an advertising dashboard.
+- View advertising packages.
+- View available placements.
+- View advertising rates.
+- View campaign duration options.
+- Submit advertisement details.
+- Upload advertisement images where permitted.
+- Provide destination URLs.
+- Select an available placement.
+- Choose campaign start and end dates.
+- View payment instructions.
+- Submit payment references.
+- Submit payment confirmation requests.
+- Track campaign approval status.
+- View campaign duration.
+- View campaign performance where measurable.
+
+## 14.3 Advertising Packages and Rates
+
+Create an admin-managed advertising rate chart.
+
+The rate chart must be configurable.
+
+Administrators should be able to set:
+
+- Placement.
+- Campaign duration.
+- Price.
+- Available slots.
+- Package description.
+- Special conditions.
+- Campaign availability.
+
+Advertisers should see the applicable rates after logging in or entering the advertising section.
+
+Do not hardcode permanent advertising prices.
+
+## 14.4 Payment Verification
+
+Support manual payment confirmation, including bKash where configured.
+
+Payment workflow:
+
+1. Advertiser selects a package.
+2. The system displays the current payment instructions.
+3. Advertiser makes payment through the configured method.
+4. Advertiser submits transaction reference and required details.
+5. The system creates a pending payment verification record.
+6. Authorized administrator reviews the submission.
+7. Administrator approves or rejects the payment.
+8. After payment approval, the advertisement becomes eligible for campaign approval.
+9. Administrator reviews the advertisement content.
+10. Approved advertisements are published for the specified period.
+
+A successful payment submission must not automatically be treated as a verified payment.
+
+Never claim that a payment has been received without confirmation.
+
+## 14.5 Campaign Scheduling
+
+Support:
+
+- Pending.
+- Payment Pending.
+- Payment Verified.
+- Under Review.
+- Approved.
+- Scheduled.
+- Active.
+- Paused.
+- Rejected.
+- Expired.
+- Completed.
+
+Automatically start and stop campaigns according to verified dates and approved status.
+
+## 14.6 Advertising Compliance
+
+- Clearly label paid advertisements.
+- Never use deceptive ad placements.
+- Never encourage accidental clicks.
+- Never force ad clicks.
+- Never implement unauthorized automatic refreshing.
+- Never place ads over tool controls.
+- Respect advertising network policies.
+- Keep advertising separate from essential user functions.
+
+---
+
+# PART 15 — PRIVACY-RESPECTING VISITOR ANALYTICS
+
+Create a reliable visitor and service-usage analytics system.
+
+The admin dashboard should provide measurable information about genuine website activity.
+
+Track, where technically and legally appropriate:
+
+- Page views.
+- Unique visitor estimates.
+- Returning visitors.
+- Registered users.
+- Tool usage.
+- Search activity.
+- Product views.
+- Affiliate clicks.
+- Advertising impressions.
+- Advertising clicks.
+- Article views.
+- Referral sources.
+- Device categories.
+- Language usage.
+- Aggregated geographic information.
+
+## 15.1 Visitor Counting
+
+Clearly distinguish:
+
+- Page views.
+- Sessions.
+- Unique visitor estimates.
+- Registered accounts.
+- Active users.
+
+Do not call every page view a unique visitor.
+
+Avoid counting automated bots as genuine users where detection is feasible.
+
+Use privacy-conscious analytics and disclose tracking appropriately.
+
+## 15.2 Geographic Information
+
+Where supported, show aggregated country, division, district, or approximate geographic information.
+
+Use consent-based location sharing when precise location is genuinely required.
+
+**IMPORTANT PRIVACY RULE:**
+
+Do not attempt to secretly track a person's physical location using their mobile number.
+
+A phone number does not provide legitimate access to someone's live GPS location.
+
+Do not use unauthorized location databases, telecom systems, spyware, or hidden tracking.
+
+If a location-related service is necessary, use explicit user consent, browser/device permission, and appropriate privacy disclosures.
+
+Never expose precise user location in public analytics reports.
+
+---
+
+# PART 16 — GLOBAL SEARCH AND NAVIGATION
+
+Preserve the existing global search functionality and extend it to support the complete platform.
+
+Search across:
+
+- Marketplace.
+- Classifieds.
+- Rentals.
+- Lost & Found.
+- Blood Donors, according to access permissions.
+- Business Directory.
+- TutorConnect.
+- Smart Tools.
+- Calculators.
+- PDF Tools.
+- Image Tools.
+- Deals.
+- Products.
+- AI Tools.
+- Digital Services.
+- Knowledge and Guides.
+- Jobs.
+- Career News.
+
+Requirements:
+
+- Bengali search.
+- English search.
+- Search suggestions.
+- Category filters.
+- Fast results.
+- Keyboard accessibility.
+- Useful empty states.
+- Relevant result ranking.
+- Privacy-conscious search analytics.
+
+Preserve existing menu structures.
+
+New modules must be added through appropriate navigation extensions.
+
+Do not delete existing menu items.
+
+Do not create duplicate menu entries.
+
+---
+
+# PART 17 — COMPLETE CENTRALIZED ADMIN DASHBOARD
+
+Build or improve the existing admin dashboard.
+
+Do not create a separate competing admin application.
+
+Reuse existing authentication and authorization.
+
+## 17.1 Dashboard Overview
+
+Show actual measurable statistics:
+
+- Total registered users.
+- Active users, if measurable.
+- Visitor statistics.
+- Page views.
+- Published articles.
+- Products.
+- Active deals.
+- Expired deals.
+- AI tools.
+- Digital services.
+- Job advertisements.
+- Tool usage.
+- Affiliate clicks.
+- Sponsored listings.
+- Advertising campaigns.
+- Payment verification requests.
+- Advertising performance.
+- Recent administrative activity.
+
+Add charts for:
+
+- User activity.
+- Visitor trends.
+- Popular pages.
+- Popular tools.
+- Popular content.
+- Outbound clicks.
+- Affiliate clicks.
+- Advertising impressions.
+- Content publishing trends.
+
+Use actual data only.
+
+Provide useful empty states when information is unavailable.
+
+## 17.2 User Management
+
+Support:
+
+- View users.
+- Search users.
+- Filter users.
+- View user details.
+- View registration date.
+- View account status.
+- Manage authorized roles.
+- Activate or deactivate accounts where supported.
+- Suspend accounts where supported.
+- Review relevant user activity.
+
+Never expose passwords or authentication tokens.
+
+Prevent privilege escalation.
+
+## 17.3 Content Management
+
+Support:
+
+- Create articles.
+- Edit articles.
+- Save drafts.
+- Publish.
+- Unpublish.
+- Schedule publication.
+- Manage categories.
+- Manage featured images.
+- Manage authors.
+- Manage Bengali content.
+- Manage English content.
+- Manage SEO information.
+- Delete with confirmation and appropriate authorization.
+
+## 17.4 Marketplace and Classifieds Management
+
+Reuse existing management interfaces.
+
+Provide authorized administration for:
+
+- Listings.
+- Products.
+- Categories.
+- Subcategories.
+- Listing status.
+- Reported content.
+- Featured entries.
+- Moderation.
+- Appropriate removal or suspension.
+
+Do not introduce a second listing management system.
+
+## 17.5 Deals Management
+
+Manage:
+
+- Products.
+- Images.
+- Categories.
+- Merchants.
+- Prices.
+- Discounts.
+- Affiliate URLs.
+- Expiration dates.
+- Verification dates.
+- Sponsored status.
+- Availability.
+
+## 17.6 AI Tools Management
+
+Manage:
+
+- Tool names.
+- Descriptions.
+- Categories.
+- Official URLs.
+- Pricing status.
+- Free-plan information.
+- Featured status.
+- Verification dates.
+
+## 17.7 Bangladesh Services Management
+
+Manage:
+
+- Service information.
+- Categories.
+- Logos.
+- Official links.
+- Contact information.
+- Sources.
+- Verification dates.
+- Listing status.
+
+## 17.8 Smart Tools Management
+
+Manage:
+
+- Tool names.
+- Bengali and English descriptions.
+- Categories.
+- Display order.
+- Homepage placement.
+- SEO metadata.
+- Enable/disable status.
+
+Do not unnecessarily modify calculation formulas.
+
+## 17.9 Advertising Management
+
+Manage:
+
+- Advertisers.
+- Campaigns.
+- Placements.
+- Rate charts.
+- Packages.
+- Payment verification.
+- Advertisement content.
+- Campaign scheduling.
+- Campaign status.
+- Performance records.
+
+## 17.10 Affiliate Management
+
+Manage:
+
+- Merchants.
+- Affiliate URLs.
+- Product relationships.
+- Campaign identifiers.
+- Outbound clicks.
+- Click reports.
+- Affiliate disclosures.
+- Inactive links.
+- Available conversion data.
+- Authorized CSV exports.
+
+Never fabricate conversions or commissions.
+
+## 17.11 Jobs and Automation Management
+
+Manage:
+
+- Job categories.
+- Source configuration.
+- Automation schedules.
+- Collected content.
+- Duplicate detection.
+- Review queues.
+- Approval.
+- Publishing status.
+- Expired notices.
+- Automation logs.
+- Failed task alerts.
+
+## 17.12 Website Settings
+
+Provide authorized settings for:
+
+- Website name.
+- Tagline.
+- Logo.
+- Favicon.
+- Supported languages.
+- Default language.
+- Contact information.
+- Social links.
+- Footer content.
+- Homepage section visibility.
+- Maintenance mode.
+- Analytics configuration.
+- API configuration.
+- Advertising configuration.
+
+Preserve existing environment variables and secret management.
+
+## 17.13 Activity Logs
+
+Record important administrator activities:
+
+- Login events where available.
+- Content creation and updates.
+- Content deletion.
+- Role changes.
+- Product changes.
+- Advertisement changes.
+- Payment verification actions.
+- Website setting changes.
+
+Include administrator identifier, action, affected record, timestamp, and appropriate metadata.
+
+Never log passwords, tokens, or unnecessary personal information.
+
+## 17.14 Reports and Exports
+
+Provide authorized CSV exports for:
+
+- User registrations.
+- Content.
+- Products.
+- Deals.
+- AI tools.
+- Digital services.
+- Job advertisements.
+- Affiliate clicks.
+- Advertising metrics.
+- Other available reports.
+
+Apply access control before exporting sensitive data.
+
+## 17.15 Admin Notifications
+
+Support real notifications for:
+
+- New user registrations.
+- Pending payment verification.
+- New advertising submissions.
+- Campaign expiration.
+- Expired deals.
+- Unverified listings.
+- Failed scheduled tasks.
+- Integration failures.
+- Important security alerts.
+
+Never generate fake notifications.
+
+---
+
+# PART 18 — SECURE AUTHENTICATION AND ROLE-BASED ACCESS
+
+Preserve the existing Firebase Authentication system or the actual authentication architecture discovered during the audit.
+
+Do not create competing authentication.
+
+Support existing and necessary administrative roles, where appropriate:
+
+1. Super Admin.
+2. Admin.
+3. Editor.
+4. Content Manager.
+5. Advertising Manager.
+6. Read-only Analyst.
+
+Requirements:
+
+- Protected admin routes.
+- Trusted backend authorization.
+- Role-based access control.
+- Appropriate session validation.
+- Secure logout.
+- Secure account recovery.
+- Protection against unauthorized privilege escalation.
+- Audit logging.
+- Server-side validation.
+- Appropriate Firebase Security Rules.
+
+Do not rely on hidden frontend buttons for security.
+
+Do not allow public administrator registration.
+
+Do not grant administrator privileges through ordinary user-editable profile fields.
+
+Preserve existing user permissions.
+
+Use secure backend functions or equivalent trusted environments for privileged operations.
+
+---
+
+# PART 19 — SEO AND SEARCH ENGINE OPTIMIZATION
+
+Implement a comprehensive technical SEO system.
+
+Every appropriate indexable public page should support:
+
+- Unique SEO title.
+- Unique meta description.
+- Canonical URL.
+- Open Graph title.
+- Open Graph description.
+- Open Graph image.
+- Twitter/X metadata.
+- Robots directives.
+- Language information.
+- Appropriate structured data.
+
+## 19.1 Bilingual SEO
+
+Support:
+
+- Bengali SEO.
+- English SEO.
+- Canonical URLs.
+- hreflang="bn".
+- hreflang="en".
+- hreflang="x-default".
+
+Use genuine language equivalents.
+
+Do not canonicalize every page to the homepage.
+
+## 19.2 Sitemap
+
+Generate an automatic XML sitemap containing valid public URLs from:
+
+- Homepage.
+- Existing marketplace pages where appropriate.
+- Smart Tools.
+- Calculators.
+- PDF Tools.
+- Image Tools.
+- Deals.
+- Products.
+- AI Tools.
+- Bangladesh Services.
+- Knowledge and Guides.
+- Job advertisements.
+- Relevant public categories.
+
+Exclude:
+
+- Private admin pages.
+- Login and sensitive account pages.
+- Unpublished content.
+- Invalid routes.
+- Duplicate URLs.
+- Inappropriate expired or unavailable listings.
+
+Use genuine modification dates.
+
+## 19.3 Robots.txt
+
+Allow appropriate public crawling.
+
+Prevent unnecessary crawling of sensitive routes.
+
+Include the correct sitemap URL.
+
+Do not use robots.txt as an access-control mechanism.
+
+## 19.4 Structured Data
+
+Use valid JSON-LD where appropriate:
+
+- Organization.
+- WebSite.
+- WebPage.
+- WebApplication.
+- SoftwareApplication.
+- Article.
+- BreadcrumbList.
+- Product.
+- ItemList.
+
+Never fabricate ratings, reviews, prices, or organization credentials.
+
+## 19.5 Internal Linking
+
+Implement:
+
+- Breadcrumbs.
+- Related tools.
+- Related articles.
+- Related products.
+- Related services.
+- Related job information.
+- Category links.
+- Language-aware internal links.
+
+Avoid irrelevant internal linking.
+
+## 19.6 SEO Health Monitoring
+
+Where feasible, monitor:
+
+- Broken internal links.
+- Missing metadata.
+- Duplicate canonical URLs.
+- Missing images.
+- Invalid sitemap entries.
+- Missing language equivalents.
+- Broken routes.
+- Expired product URLs where detectable.
+
+Preserve existing indexed URLs and backlinks.
+
+Use proper 301 redirects only when a genuine equivalent destination exists.
+
+Never redirect every old URL to the homepage.
+
+---
+
+# PART 20 — GOOGLE ANALYTICS AND TRAFFIC INTELLIGENCE
+
+Implement Google Analytics 4 readiness and integration.
+
+Use a configurable public measurement ID, such as:
+
+VITE_GA4_MEASUREMENT_ID
+
+Never expose private service account credentials.
+
+Support consent-aware analytics loading.
+
+Avoid duplicate initialization.
+
+Track useful events:
+
+1. page_view.
+2. tool_used.
+3. file_tool_completed.
+4. search_performed.
+5. language_changed.
+6. deal_viewed.
+7. product_clicked.
+8. affiliate_outbound_click.
+9. ai_tool_clicked.
+10. service_link_clicked.
+11. article_viewed.
+12. newsletter_subscribed, if implemented.
+13. job_viewed.
+14. job_application_link_clicked.
+15. advertisement_viewed, where permitted.
+
+Do not send private file contents, personal identifiers, passwords, or secrets to analytics.
+
+## Search Console
+
+Prepare:
+
+- Domain verification guidance.
+- DNS TXT instructions.
+- HTML verification where appropriate.
+- Sitemap submission guidance.
+- URL inspection workflow.
+- Indexing issue monitoring.
+- Search performance reporting.
+
+Do not claim verification or indexing without evidence.
+
+---
+
+# PART 21 — SECURITY, PRIVACY AND DATA PROTECTION
+
+Perform security-focused development throughout the project.
+
+Requirements:
+
+- Input validation.
+- Output escaping.
+- XSS protection.
+- SQL/NoSQL injection protection as applicable.
+- CSRF protection where applicable.
+- Authentication security.
+- Authorization security.
+- IDOR protection.
+- Secure file uploads.
+- File type validation.
+- Safe URL handling.
+- Rate limiting where appropriate.
+- Secure headers.
+- CORS review.
+- Dependency security review.
+- API key protection.
+- Environment variable protection.
+- Secure database rules.
+- Appropriate session management.
+
+Never expose private credentials.
+
+Never collect unnecessary personal information.
+
+Never upload private user files to external services without informed consent.
+
+Provide:
+
+- Privacy Policy.
+- Terms of Service.
+- Contact information.
+- Appropriate cookie and consent controls.
+- Data-request process.
+- Relevant advertising and affiliate disclosures.
+
+Sensitive operations must be protected by trusted backend authorization.
+
+---
+
+# PART 22 — AUTOMATION AND AI INTEGRATION
+
+Evaluate and improve automation without replacing existing working features.
+
+Potential capabilities:
+
+- Intelligent search.
+- Content recommendations.
+- AI-assisted content creation.
+- Smart product discovery.
+- FAQ assistance.
+- Customer support assistance.
+- Bengali and English assistance.
+- Merchant assistance.
+- Knowledge recommendations.
+- Automated reporting.
+- Scheduled publishing.
+- Data validation.
+- Notifications.
+- Error alerts.
+- Content moderation assistance.
+
+AI-generated content must be reviewed where factual accuracy, legal implications, sensitive information, or business decisions are involved.
+
+## AI Security
+
+Implement:
+
+- Server-side AI requests where appropriate.
+- API key protection.
+- Rate limiting.
+- Input validation.
+- Output validation.
+- Prompt-injection defenses.
+- Abuse prevention.
+- Usage limits.
+- Cost controls.
+- Sensitive data protection.
+
+AI must never independently:
+
+- Delete user accounts.
+- Modify financial records.
+- Approve sensitive payments.
+- Change administrator permissions.
+- Publish sensitive content.
+- Perform irreversible actions.
+
+Require human approval for sensitive operations.
+
+Do not activate paid AI services without approval.
+
+---
+
+# PART 23 — PERFORMANCE AND SCALABILITY
+
+Optimize the application without sacrificing existing functionality.
+
+Review:
+
+- JavaScript bundle size.
+- Image optimization.
+- Lazy loading.
+- Font loading.
+- Route-level code splitting.
+- Database query efficiency.
+- Pagination.
+- API efficiency.
+- Caching.
+- Background jobs.
+- Queue processing.
+- Storage management.
+- Asset delivery.
+- Mobile performance.
+
+Monitor actual Core Web Vitals:
+
+- LCP.
+- INP.
+- CLS.
+
+Use real measurements.
+
+Do not fabricate Lighthouse scores or performance improvements.
+
+Prepare the platform for increased traffic, merchants, listings, and concurrent usage.
+
+Do not run disruptive load tests against production.
+
+Do not migrate infrastructure or purchase additional services without approval.
+
+---
+
+# PART 24 — BACKUP, RECOVERY AND DATA INTEGRITY
+
+Maintain a reliable backup strategy appropriate to the actual infrastructure.
+
+Include:
+
+- Source code backups.
+- Database backups.
+- User-uploaded files.
+- Important configurations.
+- Storage backups.
+- Environment configuration, securely protected.
+
+Requirements:
+
+- Backup scheduling.
+- Backup retention.
+- Backup integrity checks.
+- Recovery documentation.
+- Isolated recovery testing where feasible.
+
+Never assume a backup is usable until verified.
+
+Never perform destructive migrations without a recoverable backup.
+
+Never restore an old database over newer production data without assessing the consequences.
+
+---
+
+# PART 25 — DEVELOPMENT AND IMPLEMENTATION WORKFLOW
+
+All development must follow controlled implementation groups.
+
+Do not attempt to implement the entire platform in one unstructured operation.
+
+## MASTER DEVELOPMENT ROADMAP
+
+### PHASE 1 — EXISTING PROJECT AUDIT AND ARCHITECTURE
+
+- Inspect the complete existing project.
+- Identify current architecture.
+- Review database and APIs.
+- Inventory designs, assets, menus, categories, and routes.
+- Assess security and technical risks.
+- Establish preservation baseline.
+- Prepare backup and recovery strategy.
+- Present architecture and implementation roadmap.
+
+### PHASE 2 — BILINGUAL CORE AND DESIGN SYSTEM
+
+- Improve existing design system.
+- Preserve current homepage.
+- Extend navigation.
+- Improve bilingual architecture.
+- Improve global search.
+- Maintain dark/light mode.
+- Preserve existing marketplace and community modules.
+
+### PHASE 3 — SMART TOOLS AND UTILITIES
+
+- Image tools.
+- PDF tools.
+- Financial calculators.
+- Currency converter.
+- Functional and accuracy testing.
+
+### PHASE 4 — BUSINESS MODULES
+
+- Deals and Shopping.
+- AI Tools Directory.
+- Bangladesh Digital Services.
+- Knowledge and Guides.
+- Integrate with existing homepage, search, and navigation.
+
+### PHASE 5 — CENTRALIZED ADMIN DASHBOARD
+
+- Authentication and authorization.
+- Dashboard overview.
+- User management.
+- CMS.
+- Marketplace management.
+- Deals management.
+- AI directory management.
+- Services management.
+- Smart Tools management.
+- Advertising management.
+- Affiliate management.
+- Website settings.
+- Reports and notifications.
+
+### PHASE 6 — ADVANCED SEO AND ANALYTICS
+
+- Technical SEO.
+- Bilingual SEO.
+- Sitemap.
+- Robots.txt.
+- Structured data.
+- GA4.
+- Search Console readiness.
+- Traffic Intelligence Dashboard.
+- SEO health monitoring.
+
+### PHASE 7 — COMPREHENSIVE QA AND SECURITY AUDIT
+
+- Functional testing.
+- Authentication testing.
+- Authorization testing.
+- Database integrity testing.
+- API testing.
+- Module testing.
+- SEO testing.
+- Analytics testing.
+- Responsive testing.
+- Bengali/English testing.
+- Accessibility testing.
+- Security audit.
+- Performance testing.
+- Bug fixing.
+- Regression testing.
+
+### PHASE 8 — SAFE PRODUCTION DEPLOYMENT
+
+Only after explicit owner approval.
+
+- Review Phase 7 report.
+- Verify security readiness.
+- Verify backups.
+- Inspect hosting.
+- Prepare release.
+- Verify configuration.
+- Deploy approved changes.
+- Test production.
+- Prepare rollback.
+
+### PHASE 9 — POST-LAUNCH MAINTENANCE
+
+- Availability monitoring.
+- Security monitoring.
+- Backup monitoring.
+- Performance monitoring.
+- Functional health checks.
+- Dependency monitoring.
+- SEO monitoring.
+- Incident management.
+- Maintenance reports.
+
+### PHASE 10 — BUSINESS GROWTH AND REVENUE OPTIMIZATION
+
+- Business performance audit.
+- User acquisition.
+- User onboarding.
+- Retention.
+- Merchant acquisition.
+- Revenue opportunities.
+- Advertising optimization.
+- Affiliate optimization.
+- SEO and content growth.
+- Conversion optimization.
+- Controlled A/B testing proposals.
+
+### PHASE 11 — ADVANCED AUTOMATION AND AI
+
+- Existing AI audit.
+- Intelligent search.
+- Recommendations.
+- AI assistance.
+- Merchant workflows.
+- Scheduled automation.
+- Reporting.
+- Security and cost assessment.
+
+### PHASE 12 — SCALABILITY AND INFRASTRUCTURE
+
+- Infrastructure audit.
+- Database optimization.
+- Performance analysis.
+- Storage optimization.
+- High-traffic readiness.
+- Reliability.
+- Disaster recovery.
+- Infrastructure cost assessment.
+
+### PHASE 13 — PRODUCT EVOLUTION AND LONG-TERM ROADMAP
+
+- Product review.
+- User feedback analysis.
+- Feature opportunity analysis.
+- Bangladesh market relevance.
+- UX improvements.
+- Future feature proposals.
+- Long-term roadmap.
+
+No major new feature should be implemented without appropriate approval.
+
+---
+
+# PART 26 — STRICT IMPLEMENTATION RULES FOR EVERY PHASE
+
+Before each implementation phase or independent development group:
+
+1. Inspect relevant existing files.
+2. Identify dependencies.
+3. Identify reusable components.
+4. List exact files to create.
+5. List exact files to modify.
+6. Explain intended modifications.
+7. Explain potential risks.
+8. Identify database changes.
+9. Identify security implications.
+10. Explain preservation measures.
+
+Then implement in small, controlled steps.
+
+After implementation:
+
+1. Run TypeScript checks if applicable.
+2. Run lint checks if available.
+3. Run the existing automated tests.
+4. Run the production build.
+5. Test affected routes.
+6. Test affected forms and buttons.
+7. Test database operations.
+8. Test permissions.
+9. Test Bengali.
+10. Test English.
+11. Test mobile layouts.
+12. Test integrations.
+13. Perform regression testing.
+
+Fix critical issues before continuing.
+
+Do not begin a dependent phase until its prerequisite phase has been actually implemented, tested, and reported.
+
+Do not assume previous approval means previous features were implemented successfully.
+
+---
+
+# PART 27 — COMPREHENSIVE QUALITY ASSURANCE
+
+Test the complete application.
+
+## 27.1 Functional Testing
+
+Test every:
+
+- Page.
+- Route.
+- Menu.
+- Submenu.
+- Button.
+- Link.
+- Form.
+- Modal.
+- Search field.
+- Filter.
+- Dropdown.
+- Download function.
+- Upload function.
+- User interaction.
+
+Verify that each element performs its intended action.
+
+No dead buttons.
+
+No fake features.
+
+No broken links.
+
+No unexplained blank pages.
+
+## 27.2 Authentication Testing
+
+Test:
+
+- Registration.
+- Login.
+- Incorrect credentials.
+- Logout.
+- Session persistence.
+- Session expiration.
+- Password recovery.
+- Protected pages.
+- User permissions.
+- Profile updates.
+
+## 27.3 Database and API Testing
+
+Verify:
+
+- Create.
+- Read.
+- Update.
+- Delete.
+- Validation.
+- Relationships.
+- Pagination.
+- Filtering.
+- Authorization.
+- Duplicate submission handling.
+- Error handling.
+- Data integrity.
+
+Use isolated test records wherever possible.
+
+Do not conduct destructive tests against production data.
+
+## 27.4 Responsive Testing
+
+Test appropriate viewport sizes:
+
+Desktop:
+- 1920px.
+- 1440px.
+- 1366px.
+- 1280px.
+
+Tablet:
+- 1024px.
+- 768px.
+
+Mobile:
+- 430px.
+- 390px.
+- 375px.
+- 320px.
+
+Check:
+
+- Navigation.
+- Menus.
+- Header.
+- Footer.
+- Cards.
+- Tables.
+- Forms.
+- Modals.
+- Dashboard.
+- Smart Tools.
+- Marketplace.
+- Bengali text wrapping.
+- Horizontal overflow.
+
+## 27.5 Accessibility
+
+Follow practical WCAG 2.2 AA principles.
+
+Test:
+
+- Keyboard navigation.
+- Focus visibility.
+- Form labels.
+- Button accessibility.
+- Alternative text.
+- Color contrast.
+- Heading hierarchy.
+- Screen-reader labels.
+- Modal accessibility.
+- Touch targets.
+
+## 27.6 Security Audit
+
+Review:
+
+- XSS.
+- Injection vulnerabilities.
+- CSRF.
+- Authentication bypass.
+- Authorization bypass.
+- IDOR.
+- File upload security.
+- Path traversal.
+- API key exposure.
+- CORS.
+- Open redirects.
+- Rate limiting.
+- Excessive database permissions.
+- Dependency vulnerabilities.
+
+Do not perform unauthorized or destructive security testing.
+
+Fix confirmed critical and high-risk vulnerabilities before approving production deployment.
+
+---
+
+# PART 28 — COMPLETION REPORTING
+
+At the end of every major development phase, provide a detailed report.
+
+Include:
+
+1. Phase name.
+2. Audit findings.
+3. Features implemented.
+4. Features improved.
+5. Features preserved.
+6. Files created.
+7. Files modified.
+8. Dependencies added, removed, or updated.
+9. Database changes.
+10. API changes.
+11. Security changes.
+12. New routes.
+13. Design changes.
+14. Menu changes.
+15. Test cases executed.
+16. Passed tests.
+17. Failed tests.
+18. Known limitations.
+19. External configuration requirements.
+20. Remaining work.
+21. Next recommended phase.
+
+Use honest status labels:
+
+- PASS.
+- FAIL.
+- PARTIALLY PASS.
+- NOT TESTED.
+- BLOCKED.
+
+Do not mark a feature complete without actual evidence.
+
+Do not claim that a build passed unless it was executed successfully.
+
+Do not claim that an API is connected unless it was verified.
+
+Do not claim that backups exist unless their existence and usability have been checked.
+
+Do not claim deployment success without production verification.
+
+---
+
+# PART 29 — DEPLOYMENT AND HOSTING POLICY
+
+Inspect the existing hosting environment before recommending migration.
+
+Possible target infrastructure includes:
+
+- Cloudflare Pages.
+- Cloudflare Workers where required.
+- Firebase services.
+- Existing compatible hosting.
+- GitHub-based deployment.
+
+Do not assume that the existing application is compatible with every hosting platform.
+
+Inspect:
+
+- Framework.
+- Runtime.
+- Backend.
+- Database.
+- API requirements.
+- Storage.
+- Scheduled tasks.
+- Queue processing.
+- Hosting limitations.
+- Existing domain configuration.
+
+Avoid unnecessary paid infrastructure.
+
+Do not purchase services or change production hosting without explicit approval.
+
+Maintain:
+
+- HTTPS.
+- Correct canonical hostname.
+- Appropriate redirects.
+- Secure configuration.
+- Environment variable protection.
+- Deployment documentation.
+- Rollback readiness.
+
+---
+
+# PART 30 — CHANGE CONTROL AND OWNER APPROVAL
+
+The website owner retains control over all critical decisions.
+
+The following actions require explicit approval:
+
+- Removing existing features.
+- Removing menus or categories.
+- Deleting database records.
+- Changing authentication architecture.
+- Changing production DNS.
+- Migrating hosting.
+- Making irreversible database changes.
+- Activating paid services.
+- Purchasing subscriptions.
+- Introducing user subscription charges.
+- Activating new payment systems.
+- Changing major branding.
+- Publishing major unapproved features.
+- Performing production deployment.
+- Making significant infrastructure changes.
+
+For each such proposal:
+
+1. Explain the reason.
+2. Identify affected files and modules.
+3. Explain the benefits.
+4. Explain the risks.
+5. Explain possible alternatives.
+6. Explain recovery options.
+7. Wait for explicit approval.
+
+Do not interpret silence as approval.
+
+---
+
+# PART 31 — FINAL MASTER OBJECTIVE
+
+Transform the existing AkhaNei.com website into a complete, modern, secure, bilingual, user-friendly, automated, SEO-friendly, and scalable digital platform.
+
+The transformation must preserve the existing website's value and build upon it.
+
+The final platform should combine:
+
+- Existing marketplace and community services.
+- Free Smart Tools.
+- Financial calculators.
+- PDF and Image utilities.
+- Deals and Shopping.
+- Affiliate Marketing.
+- AI Tools Directory.
+- Bangladesh Digital Services.
+- Knowledge and Guides.
+- Automated Jobs and Career Information.
+- Direct Paid Advertising Marketplace.
+- Merchant Services.
+- Secure Centralized Administration.
+- Advanced Analytics.
+- SEO Infrastructure.
+- Automation and AI.
+- Business Intelligence.
+- Long-Term Scalability.
+
+The platform must remain useful to ordinary users without mandatory subscription fees.
+
+The system must be reliable, transparent, privacy-conscious, and maintainable.
+
+**MOST IMPORTANT: ALL EXISTING DESIGNS, IMAGES, DATA, INFORMATION, MENUS, MENU ITEMS, CATEGORIES, SUBCATEGORIES, ROUTES, DATABASE RECORDS, USER ACCOUNTS, AND WORKING FEATURES MUST BE PRESERVED.**
+
+Do not sacrifice existing functionality for visual redesign or architectural simplicity.
+
+Do not remove something merely because it appears duplicated.
+
+Investigate whether it is genuinely duplicated, whether it serves a different purpose, and whether other modules depend on it.
+
+---
+
+# PART 32 — HOW TO BEGIN
+
+Start with the following exact sequence.
+
+**STEP 1: COMPLETE PROJECT AUDIT**
+
+Inspect the entire existing AkhaNei.com project.
+
+Do not modify files yet.
+
+**STEP 2: PRESERVATION BASELINE**
+
+Document all existing designs, images, information, menus, items, categories, routes, modules, database structures, APIs, and working functionality.
+
+**STEP 3: DUPLICATION AND CONFLICT ANALYSIS**
+
+Compare existing features with the proposed platform.
+
+Identify:
+
+- Genuine duplicate requirements.
+- Existing features that already satisfy requirements.
+- Similar features that serve different purposes.
+- Conflicting requirements.
+- Missing functionality.
+- Security and privacy risks.
+
+Do not remove distinct features merely because their names are similar.
+
+**STEP 4: TECHNICAL ARCHITECTURE**
+
+Present the complete technical architecture, database extension plan, hosting compatibility assessment, security strategy, and development roadmap.
+
+**STEP 5: IMPLEMENTATION PLAN**
+
+Present the exact files to create and modify for the first development phase.
+
+**STEP 6: OWNER APPROVAL**
+
+Wait for approval before critical changes.
+
+**STEP 7: CONTROLLED IMPLEMENTATION**
+
+Implement one development group at a time.
+
+**STEP 8: TESTING AND VERIFICATION**
+
+Test every relevant feature and compare the result against the preservation baseline.
+
+**STEP 9: COMPLETION REPORT**
+
+Provide actual implementation and testing results.
+
+**STEP 10: NEXT PHASE**
+
+Wait for approval before proceeding to any phase requiring owner authorization.
+
+---
+
+## FINAL NON-NEGOTIABLE COMMAND
+
+You are not authorized to destroy, replace, reset, or unnecessarily redesign the existing AkhaNei.com application.
+
+Your mission is to preserve everything valuable that already exists and progressively add the missing capabilities in a safe, organized, and technically compatible way.
+
+**PRESERVE FIRST. AUDIT SECOND. PLAN THIRD. IMPLEMENT CAREFULLY. TEST EVERYTHING. REPORT HONESTLY.**
+
+Now begin with:
+
+**PHASE 1 — COMPLETE EXISTING PROJECT AUDIT, PRESERVATION INVENTORY, TECHNICAL ARCHITECTURE AND MASTER IMPLEMENTATION ROADMAP.**
+
+Do not start coding before completing the initial audit and presenting the implementation plan.
